@@ -26,3 +26,11 @@ Prior literature was identified and assessed in the source `solution/result.md` 
 - [Wagner, Lindenbaum and Bruckstein (1998)](https://freddy.cs.technion.ac.il/wp-content/uploads/2018/01/Efficiently-searching-a-graph-by-a-smell-oriented-vertex.pdf) analyze a different label-update walk; [Yanovski, Wagner and Bruckstein (2003)](https://freddy.cs.technion.ac.il/wp-content/uploads/2018/02/A-Distributed-Ant-Algorithm-for.pdf) analyze cyclic next-exit pointers, not this vertex rule.
 
 The original catalogue and finite table, and the separately authored audit, are lab work dated 2026-11-11. No earlier source for these exact maxima is claimed to have been ruled out. Terms beyond n=12 have not been computed.
+
+## Literature search of 29 November 2026 (`athanor-oeis/LITERATURE-SEARCH.md`)
+
+One search was made for the four walk sequences together. Its brief, the agent's report, the identifiers, the guide's
+search log and the verdict are in the companion repository
+[oeis-A______-lvn-walk-cover-time-subcubic](https://github.com/iwasborninbali/oeis-A______-lvn-walk-cover-time-subcubic)
+(`PRIOR-ART.md`, `prior-art/`). Verdict: `partly-known`: the walk is established under the names Node Counting
+and LFV-v; this table of exact values was not found elsewhere, as of 29 Nov 2026.
