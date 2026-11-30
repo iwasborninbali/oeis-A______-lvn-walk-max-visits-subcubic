@@ -1,7 +1,7 @@
 # OEIS candidate (no A-number yet): Maximum pre-coverage vertex visits on subcubic graphs
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted; no A-number yet** (lab registry, 29 Nov 2026).
+**OEIS status: not submitted; no A-number yet** (lab registry, 30 Nov 2026).
 
 - A______, same walk, largest visit count before first cover: **verified** (2026-11-29: literature search (LITERATURE-SEARCH.md): partly-known. The walk is Node Counting / LFV-v (Koenig 2010 open problem; Koenig, Szymanski and Liu 2001; Akash et al. 2017); the tables of exact val). Certificate: complete.
 
